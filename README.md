@@ -1,6 +1,6 @@
 # aicgen Site
 
-Marketing and documentation site for the aicgen 2.0.0 release.
+Marketing and documentation site for the aicgen 2.0.1 release.
 
 ## Release Stats
 

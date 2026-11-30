@@ -6,7 +6,7 @@
  */
 
 export const SITE_DATA = {
-  version: '2.0.0',
+  version: '2.0.1',
 
   stats: {
     guidelines: 116,
