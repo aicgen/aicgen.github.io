@@ -12,8 +12,8 @@ export const Terminal: React.FC = () => {
     { text: "? Profile Level › full", delay: 4300, color: "text-primary" },
     { text: "? Choose Architecture › Modular Monolith", delay: 5100, color: "text-primary" },
     { text: "✔  Configuration generated successfully!", delay: 5900, color: "text-success" },
-    { text: "  + .agent/rules/instructions.md", delay: 6400, color: "text-textGray" },
-    { text: "  + .agent/workflows/check.md", delay: 6600, color: "text-textGray" },
+    { text: "  + .agents/rules/aicgen-instructions.md", delay: 6400, color: "text-textGray" },
+    { text: "  + .agents/skills/aicgen-check/SKILL.md", delay: 6600, color: "text-textGray" },
     { text: "  + AGENTS.md", delay: 6800, color: "text-textGray" },
     { text: "> Ready to code.", delay: 7400, color: "text-white" }
   ];

@@ -22,7 +22,7 @@ export const OutputPreview: React.FC = () => {
                 "Language-specific best practices",
                 "Architecture-aware folder structures",
                 "Profile-gated agentic surfaces",
-                "Validation through /check, not test hooks"
+                "Validation through /aicgen-check, not test hooks"
               ].map((item, i) => (
                 <li key={i} className="flex items-center space-x-3 text-gray-300">
                   <div className="h-2 w-2 rounded-full bg-success shadow-[0_0_8px_rgba(16,185,129,0.5)]" />
@@ -77,22 +77,16 @@ export const OutputPreview: React.FC = () => {
                         <div className="flex items-center space-x-2 text-gray-300 pt-1">
                             <Folder size={16} className="text-secondary" />
                             <span>skills/</span>
-                        </div>
-                        <div className="pl-6 text-gray-500">
-                             <div>└── review/SKILL.md</div>
-                        </div>
-                        <div className="flex items-center space-x-2 text-gray-300 pt-1">
-                            <Folder size={16} className="text-primary" />
-                            <span>commands/</span>
                             <span className="text-xs text-primary/60 font-mono">new</span>
                         </div>
                         <div className="pl-6 text-gray-500 space-y-1">
-                            <div>├── spec.md</div>
-                            <div>├── research.md</div>
-                            <div>├── plan.md</div>
-                            <div>├── build.md</div>
-                            <div>├── check.md <span className="text-primary/60">tests</span></div>
-                            <div>└── ship.md</div>
+                            <div>├── review/SKILL.md</div>
+                            <div>├── aicgen-spec/SKILL.md</div>
+                            <div>├── aicgen-research/SKILL.md</div>
+                            <div>├── aicgen-plan/SKILL.md</div>
+                            <div>├── aicgen-build/SKILL.md</div>
+                            <div>├── aicgen-check/SKILL.md <span className="text-primary/60">tests</span></div>
+                            <div>└── aicgen-ship/SKILL.md</div>
                         </div>
                     </div>
                 </div>

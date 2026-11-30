@@ -418,50 +418,50 @@ title: aicgen
               </div>
               <h3 class="text-2xl font-bold text-white mb-2">SDLC Workflow Commands</h3>
               <p class="text-textGray text-sm leading-relaxed">
-                6 lifecycle commands guide requirements, planning, validation,
-                and shipping. /check owns test validation instead of generated
-                test hooks.
+                6 namespaced lifecycle commands guide requirements, planning,
+                validation, and shipping. /aicgen-check owns test validation
+                instead of generated test hooks.
               </p>
             </div>
             <div class="flex-1">
               <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
                 <div class="bg-[#0f172a]/80 rounded-lg p-3 border border-white/5 hover:border-primary/30 transition-colors">
-                  <div class="font-mono text-primary text-sm font-semibold mb-1">/spec</div>
+                  <div class="font-mono text-primary text-sm font-semibold mb-1">/aicgen-spec</div>
                   <div class="text-textGray text-xs leading-relaxed">Capture requirements &amp; acceptance criteria</div>
                 </div>
                 <div class="bg-[#0f172a]/80 rounded-lg p-3 border border-white/5 hover:border-primary/30 transition-colors">
-                  <div class="font-mono text-primary text-sm font-semibold mb-1">/research</div>
+                  <div class="font-mono text-primary text-sm font-semibold mb-1">/aicgen-research</div>
                   <div class="text-textGray text-xs leading-relaxed">Codebase scan + web research + infra preference</div>
                 </div>
                 <div class="bg-[#0f172a]/80 rounded-lg p-3 border border-white/5 hover:border-primary/30 transition-colors">
-                  <div class="font-mono text-primary text-sm font-semibold mb-1">/plan</div>
+                  <div class="font-mono text-primary text-sm font-semibold mb-1">/aicgen-plan</div>
                   <div class="text-textGray text-xs leading-relaxed">Phased implementation plan with checkpoints</div>
                 </div>
                 <div class="bg-[#0f172a]/80 rounded-lg p-3 border border-white/5 hover:border-primary/30 transition-colors">
-                  <div class="font-mono text-primary text-sm font-semibold mb-1">/build</div>
+                  <div class="font-mono text-primary text-sm font-semibold mb-1">/aicgen-build</div>
                   <div class="text-textGray text-xs leading-relaxed">Execute plan phase by phase with review gates</div>
                 </div>
                 <div class="bg-[#0f172a]/80 rounded-lg p-3 border border-white/5 hover:border-primary/30 transition-colors">
-                  <div class="font-mono text-primary text-sm font-semibold mb-1">/check</div>
+                  <div class="font-mono text-primary text-sm font-semibold mb-1">/aicgen-check</div>
                   <div class="text-textGray text-xs leading-relaxed">Verify against spec, run tests, flag regressions</div>
                 </div>
                 <div class="bg-[#0f172a]/80 rounded-lg p-3 border border-white/5 hover:border-primary/30 transition-colors">
-                  <div class="font-mono text-primary text-sm font-semibold mb-1">/ship</div>
+                  <div class="font-mono text-primary text-sm font-semibold mb-1">/aicgen-ship</div>
                   <div class="text-textGray text-xs leading-relaxed">Pre-flight checks + PR description draft</div>
                 </div>
               </div>
               <div class="mt-4 flex flex-wrap items-center gap-1 text-xs text-textGray font-mono">
-                <span class="text-primary/70">/spec</span>
+                <span class="text-primary/70">/aicgen-spec</span>
                 <span class="text-white/20">→</span>
-                <span class="text-primary/70">/research</span>
+                <span class="text-primary/70">/aicgen-research</span>
                 <span class="text-white/20">→</span>
-                <span class="text-primary/70">/plan</span>
+                <span class="text-primary/70">/aicgen-plan</span>
                 <span class="text-white/20">→</span>
-                <span class="text-primary/70">/build</span>
+                <span class="text-primary/70">/aicgen-build</span>
                 <span class="text-white/20">→</span>
-                <span class="text-primary/70">/check</span>
+                <span class="text-primary/70">/aicgen-check</span>
                 <span class="text-white/20">→</span>
-                <span class="text-primary/70">/ship</span>
+                <span class="text-primary/70">/aicgen-ship</span>
               </div>
             </div>
           </div>
@@ -916,7 +916,7 @@ title: aicgen
                 <div
                   class="h-2 w-2 rounded-full bg-success shadow-[0_0_8px_rgba(16,185,129,0.5)]"
                 ></div>
-                <span>Validation through /check, not test hooks</span>
+                <span>Validation through /aicgen-check, not test hooks</span>
               </li>
             </ul>
           </div>
@@ -991,24 +991,16 @@ title: aicgen
                       <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/>
                     </svg>
                     <span>skills/</span>
-                  </div>
-                  <div class="pl-6 text-gray-500">
-                    <div>└── review/SKILL.md</div>
-                  </div>
-                  <div class="flex items-center space-x-2 text-gray-300 pt-1">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-primary">
-                      <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/>
-                    </svg>
-                    <span>commands/</span>
                     <span class="text-xs text-primary/60 font-mono">new</span>
                   </div>
                   <div class="pl-6 text-gray-500 space-y-0.5">
-                    <div>├── spec.md</div>
-                    <div>├── research.md</div>
-                    <div>├── plan.md</div>
-                    <div>├── build.md</div>
-                    <div>├── check.md <span class="text-primary/60">tests</span></div>
-                    <div>└── ship.md</div>
+                    <div>├── review/SKILL.md</div>
+                    <div>├── aicgen-spec/SKILL.md</div>
+                    <div>├── aicgen-research/SKILL.md</div>
+                    <div>├── aicgen-plan/SKILL.md</div>
+                    <div>├── aicgen-build/SKILL.md</div>
+                    <div>├── aicgen-check/SKILL.md <span class="text-primary/60">tests</span></div>
+                    <div>└── aicgen-ship/SKILL.md</div>
                   </div>
                 </div>
               </div>
@@ -1033,8 +1025,19 @@ title: aicgen
                   <div>├── language.instructions.md</div>
                   <div>├── architecture.instructions.md</div>
                   <div>├── testing.instructions.md</div>
-                  <div>├── security.instructions.md</div>
-                  <div>└── workflows.instructions.md <span class="text-primary/60">new</span></div>
+                  <div>└── security.instructions.md</div>
+                </div>
+                <div class="flex items-center space-x-2 text-gray-300">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-secondary">
+                    <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/>
+                  </svg>
+                  <span>.github/skills/</span>
+                  <span class="text-xs text-primary/60 font-mono">new</span>
+                </div>
+                <div class="pl-6 space-y-1 text-gray-500">
+                  <div>├── aicgen-spec/SKILL.md</div>
+                  <div>├── aicgen-check/SKILL.md <span class="text-primary/60">tests</span></div>
+                  <div>└── aicgen-ship/SKILL.md</div>
                 </div>
               </div>
             </div>
@@ -1045,22 +1048,20 @@ title: aicgen
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-secondary">
                   <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/>
                 </svg>
-                <span>.agent/</span>
+                <span>.agents/</span>
               </div>
               <div class="pl-4 border-l border-white/10 ml-2 space-y-2">
                 <div class="flex items-center space-x-2 text-primary">
                   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/>
                   </svg>
-                  <span>rules/instructions.md</span>
+                  <span>rules/aicgen-instructions.md</span>
                 </div>
                 <div class="pl-6 text-gray-500 text-xs space-y-1 mt-2">
-                  <div class="text-gray-400">rules/language.md</div>
-                  <div class="text-gray-500">TypeScript strict mode, async patterns...</div>
-                  <div class="text-gray-400 mt-1">rules/architecture.md</div>
-                  <div class="text-gray-500">Event-driven patterns, SOLID...</div>
-                  <div class="text-gray-400 mt-1">workflows/check.md <span class="text-primary/60">tests</span></div>
-                  <div class="text-gray-500">/spec → /research → /plan → /build...</div>
+                  <div class="text-gray-400">rules/aicgen-*.md</div>
+                  <div class="text-gray-500">TypeScript strict mode, async patterns, SOLID...</div>
+                  <div class="text-gray-400 mt-1">skills/aicgen-check/SKILL.md <span class="text-primary/60">tests</span></div>
+                  <div class="text-gray-500">/aicgen-spec → /aicgen-research → /aicgen-plan → /aicgen-build...</div>
                 </div>
               </div>
             </div>
@@ -1076,9 +1077,9 @@ title: aicgen
               <div class="pl-4 border-l border-white/10 ml-2 space-y-2">
                 <div class="text-gray-500">plugins/aicgen-sdlc/skills/</div>
                 <div class="pl-6 text-gray-500 space-y-1">
-                  <div>├── spec/SKILL.md</div>
-                  <div>├── check/SKILL.md</div>
-                  <div>└── ship/SKILL.md</div>
+                  <div>├── aicgen-spec/SKILL.md</div>
+                  <div>├── aicgen-check/SKILL.md</div>
+                  <div>└── aicgen-ship/SKILL.md</div>
                 </div>
                 <div class="text-gray-500">.codex/hooks.json <span class="text-primary/60">full guardrail</span></div>
               </div>

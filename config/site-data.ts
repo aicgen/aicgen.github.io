@@ -55,19 +55,19 @@ export const SITE_DATA = {
 
   sdlcWorkflow: {
     commands: [
-      { name: '/spec', description: 'Capture requirements & acceptance criteria' },
-      { name: '/research', description: 'Codebase scan + web research + infra preference' },
-      { name: '/plan', description: 'Phased implementation plan with checkpoints' },
-      { name: '/build', description: 'Execute plan phase by phase with review gates' },
-      { name: '/check', description: 'Verify against spec, run tests, flag regressions' },
-      { name: '/ship', description: 'Pre-flight checks + PR description draft' },
+      { name: '/aicgen-spec', description: 'Capture requirements & acceptance criteria' },
+      { name: '/aicgen-research', description: 'Codebase scan + web research + infra preference' },
+      { name: '/aicgen-plan', description: 'Phased implementation plan with checkpoints' },
+      { name: '/aicgen-build', description: 'Execute plan phase by phase with review gates' },
+      { name: '/aicgen-check', description: 'Verify against spec, run tests, flag regressions' },
+      { name: '/aicgen-ship', description: 'Pre-flight checks + PR description draft' },
     ],
   },
 
   features: {
     sdlcWorkflows: {
       title: 'SDLC Workflow Commands',
-      description: 'Six lifecycle commands (/spec → /research → /plan → /build → /check → /ship) guide requirements, planning, validation, and shipping. /check owns test validation instead of generated test hooks.',
+      description: 'Six namespaced lifecycle commands (/aicgen-spec → /aicgen-research → /aicgen-plan → /aicgen-build → /aicgen-check → /aicgen-ship) guide requirements, planning, validation, and shipping. The aicgen- prefix keeps them clear of built-in assistant commands, and /aicgen-check owns test validation instead of generated test hooks.',
     },
     multiAssistant: {
       title: 'Multi-Assistant Support',
