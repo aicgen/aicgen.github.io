@@ -13,7 +13,7 @@ export const Terminal: React.FC = () => {
     { text: "? Choose Architecture › Modular Monolith", delay: 5100, color: "text-primary" },
     { text: "✔  Configuration generated successfully!", delay: 5900, color: "text-success" },
     { text: "  + .agents/rules/aicgen-instructions.md", delay: 6400, color: "text-textGray" },
-    { text: "  + .agents/skills/aicgen-check/SKILL.md", delay: 6600, color: "text-textGray" },
+    { text: "  + .agents/skills/acg-check/SKILL.md", delay: 6600, color: "text-textGray" },
     { text: "  + AGENTS.md", delay: 6800, color: "text-textGray" },
     { text: "> Ready to code.", delay: 7400, color: "text-white" }
   ];

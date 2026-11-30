@@ -29,7 +29,7 @@ This project follows structured coding guidelines organized by category:
 ## Important Notes
 
 - **Follow the guidelines** referenced above.
-- **Verification**: Use sub-agents in `.claude/agents/` to review compliance and `/aicgen-check` to validate tests.
+- **Verification**: Use sub-agents in `.claude/agents/` to review compliance and `/acg-check` to validate tests.
 - **Constraints**: Hooks in `.claude/settings.json` are guardrails only; do not add automatic test-suite hooks.
 
 ---

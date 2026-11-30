@@ -55,7 +55,7 @@
     "profileLevel": "full",
     "safety": [
       "Generated hooks are limited to local deterministic checks.",
-      "Generated hooks do not run test suites; use /aicgen-check for validation.",
+      "Generated hooks do not run test suites; use /acg-check for validation.",
       "Review hook commands before enabling additional side-effecting automation.",
       "MCP and plugin setup scripts are not generated without explicit opt-in."
     ]

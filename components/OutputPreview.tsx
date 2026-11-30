@@ -22,7 +22,7 @@ export const OutputPreview: React.FC = () => {
                 "Language-specific best practices",
                 "Architecture-aware folder structures",
                 "Profile-gated agentic surfaces",
-                "Validation through /aicgen-check, not test hooks"
+                "Validation through /acg-check, not test hooks"
               ].map((item, i) => (
                 <li key={i} className="flex items-center space-x-3 text-gray-300">
                   <div className="h-2 w-2 rounded-full bg-success shadow-[0_0_8px_rgba(16,185,129,0.5)]" />
@@ -81,12 +81,12 @@ export const OutputPreview: React.FC = () => {
                         </div>
                         <div className="pl-6 text-gray-500 space-y-1">
                             <div>├── review/SKILL.md</div>
-                            <div>├── aicgen-spec/SKILL.md</div>
-                            <div>├── aicgen-research/SKILL.md</div>
-                            <div>├── aicgen-plan/SKILL.md</div>
-                            <div>├── aicgen-build/SKILL.md</div>
-                            <div>├── aicgen-check/SKILL.md <span className="text-primary/60">tests</span></div>
-                            <div>└── aicgen-ship/SKILL.md</div>
+                            <div>├── acg-spec/SKILL.md</div>
+                            <div>├── acg-research/SKILL.md</div>
+                            <div>├── acg-plan/SKILL.md</div>
+                            <div>├── acg-build/SKILL.md</div>
+                            <div>├── acg-check/SKILL.md <span className="text-primary/60">tests</span></div>
+                            <div>└── acg-ship/SKILL.md</div>
                         </div>
                     </div>
                 </div>

@@ -75,17 +75,17 @@ export const Features: React.FC = () => {
                 ))}
               </div>
               <div className="mt-4 flex items-center text-xs text-textGray">
-                <span className="font-mono text-primary/70">/aicgen-spec</span>
+                <span className="font-mono text-primary/70">/acg-spec</span>
                 <ArrowRight className="h-3 w-3 mx-1 text-white/20" />
-                <span className="font-mono text-primary/70">/aicgen-research</span>
+                <span className="font-mono text-primary/70">/acg-research</span>
                 <ArrowRight className="h-3 w-3 mx-1 text-white/20" />
-                <span className="font-mono text-primary/70">/aicgen-plan</span>
+                <span className="font-mono text-primary/70">/acg-plan</span>
                 <ArrowRight className="h-3 w-3 mx-1 text-white/20" />
-                <span className="font-mono text-primary/70">/aicgen-build</span>
+                <span className="font-mono text-primary/70">/acg-build</span>
                 <ArrowRight className="h-3 w-3 mx-1 text-white/20" />
-                <span className="font-mono text-primary/70">/aicgen-check</span>
+                <span className="font-mono text-primary/70">/acg-check</span>
                 <ArrowRight className="h-3 w-3 mx-1 text-white/20" />
-                <span className="font-mono text-primary/70">/aicgen-ship</span>
+                <span className="font-mono text-primary/70">/acg-ship</span>
               </div>
             </div>
           </div>
