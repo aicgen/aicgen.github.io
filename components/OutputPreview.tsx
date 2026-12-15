@@ -19,8 +19,8 @@ export const OutputPreview: React.FC = () => {
             
             <ul className="space-y-4 mb-8">
               {[
-                "Language-specific best practices",
-                "Architecture-aware folder structures",
+                "Best practices for every language you pick",
+                "Architecture-aware guidance, for one pattern or several",
                 "Profile-gated agentic surfaces",
                 "Validation through /check, not test hooks"
               ].map((item, i) => (

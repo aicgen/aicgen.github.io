@@ -13,7 +13,7 @@ export const HowItWorks: React.FC = () => {
         {
             id: 2,
             title: "Configure",
-            description: "Select your coding tool, architecture pattern, and agentic profile level.",
+            description: "Select your coding tool, languages, architecture patterns, and agentic profile level. Pick several when your project mixes them.",
             icon: Settings,
             command: "Select Assistant › Claude"
         },
