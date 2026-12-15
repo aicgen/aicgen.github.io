@@ -57,9 +57,6 @@ export const Features: React.FC = () => {
           <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-secondary/5 opacity-0 group-hover:opacity-100 transition-opacity rounded-2xl" />
           <div className="relative z-10 flex flex-col lg:flex-row lg:items-center gap-8">
             <div className="lg:w-72 shrink-0">
-              <div className="inline-flex items-center px-2 py-1 rounded-full bg-primary/20 border border-primary/30 text-primary text-xs font-medium mb-3">
-                New in v{SITE_DATA.version}
-              </div>
               <h3 className="text-2xl font-bold text-white mb-2">SDLC Workflow Commands</h3>
               <p className="text-textGray text-sm leading-relaxed">
                 {SITE_DATA.stats.workflows} slash commands injected into every generated config. Structured delivery from requirements to PR — with web research and infrastructure preference built in.
