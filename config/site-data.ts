@@ -6,7 +6,7 @@
  */
 
 export const SITE_DATA = {
-  version: '2.0.1',
+  version: '2.1.0',
 
   stats: {
     guidelines: 116,
@@ -79,7 +79,7 @@ export const SITE_DATA = {
     },
     interactiveCLI: {
       title: 'Interactive CLI Wizard',
-      description: 'Professional setup wizard with smart defaults, back navigation, and auto-detection.',
+      description: 'Professional setup wizard with smart defaults, back navigation, and auto-detection. Multi-select for languages, architectures, project types, and datasources.',
     },
     hooksSubAgents: {
       title: 'Agentic Profiles',
@@ -87,7 +87,7 @@ export const SITE_DATA = {
     },
     architectureAware: {
       title: 'Architecture Aware',
-      description: 'Tailors guidelines for Microservices, Hexagonal, Modular Monoliths, and Event-Driven systems.',
+      description: 'Tailors guidelines for Microservices, Hexagonal, Modular Monoliths, and Event-Driven systems, including projects that combine several patterns or languages.',
     },
     zeroDependencies: {
       title: 'Zero Dependencies',

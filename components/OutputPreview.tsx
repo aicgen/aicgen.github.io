@@ -19,8 +19,8 @@ export const OutputPreview: React.FC = () => {
             
             <ul className="space-y-4 mb-8">
               {[
-                "Language-specific best practices",
-                "Architecture-aware folder structures",
+                "Best practices for every language you pick",
+                "Architecture-aware guidance, for one pattern or several",
                 "Profile-gated agentic surfaces",
                 "Validation through /acg-check, not test hooks"
               ].map((item, i) => (
@@ -77,7 +77,6 @@ export const OutputPreview: React.FC = () => {
                         <div className="flex items-center space-x-2 text-gray-300 pt-1">
                             <Folder size={16} className="text-secondary" />
                             <span>skills/</span>
-                            <span className="text-xs text-primary/60 font-mono">new</span>
                         </div>
                         <div className="pl-6 text-gray-500 space-y-1">
                             <div>├── review/SKILL.md</div>
