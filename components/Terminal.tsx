@@ -13,8 +13,8 @@ export const Terminal: React.FC = () => {
     { text: "? Profile Level › full", delay: 4500, color: "text-primary" },
     { text: "? Select architectures › Hexagonal, Event-Driven", delay: 5100, color: "text-primary" },
     { text: "✔  Configuration generated successfully!", delay: 5900, color: "text-success" },
-    { text: "  + .agent/rules/instructions.md", delay: 6400, color: "text-textGray" },
-    { text: "  + .agent/workflows/check.md", delay: 6600, color: "text-textGray" },
+    { text: "  + .agents/rules/aicgen-instructions.md", delay: 6400, color: "text-textGray" },
+    { text: "  + .agents/skills/acg-check/SKILL.md", delay: 6600, color: "text-textGray" },
     { text: "  + AGENTS.md", delay: 6800, color: "text-textGray" },
     { text: "> Ready to code.", delay: 7400, color: "text-white" }
   ];

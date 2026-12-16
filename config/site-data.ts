@@ -55,19 +55,19 @@ export const SITE_DATA = {
 
   sdlcWorkflow: {
     commands: [
-      { name: '/spec', description: 'Capture requirements & acceptance criteria' },
-      { name: '/research', description: 'Codebase scan + web research + infra preference' },
-      { name: '/plan', description: 'Phased implementation plan with checkpoints' },
-      { name: '/build', description: 'Execute plan phase by phase with review gates' },
-      { name: '/check', description: 'Verify against spec, run tests, flag regressions' },
-      { name: '/ship', description: 'Pre-flight checks + PR description draft' },
+      { name: '/acg-spec', description: 'Capture requirements & acceptance criteria' },
+      { name: '/acg-research', description: 'Codebase scan + web research + infra preference' },
+      { name: '/acg-plan', description: 'Phased implementation plan with checkpoints' },
+      { name: '/acg-build', description: 'Execute plan phase by phase with review gates' },
+      { name: '/acg-check', description: 'Verify against spec, run tests, flag regressions' },
+      { name: '/acg-ship', description: 'Pre-flight checks + PR description draft' },
     ],
   },
 
   features: {
     sdlcWorkflows: {
       title: 'SDLC Workflow Commands',
-      description: 'Six lifecycle commands (/spec → /research → /plan → /build → /check → /ship) guide requirements, planning, validation, and shipping. /check owns test validation instead of generated test hooks.',
+      description: 'Six namespaced lifecycle commands (/acg-spec → /acg-research → /acg-plan → /acg-build → /acg-check → /acg-ship) guide requirements, planning, validation, and shipping. The acg- prefix keeps them clear of built-in assistant commands, and /acg-check owns test validation instead of generated test hooks.',
     },
     multiAssistant: {
       title: 'Multi-Assistant Support',

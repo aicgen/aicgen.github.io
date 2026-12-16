@@ -22,7 +22,7 @@ export const OutputPreview: React.FC = () => {
                 "Best practices for every language you pick",
                 "Architecture-aware guidance, for one pattern or several",
                 "Profile-gated agentic surfaces",
-                "Validation through /check, not test hooks"
+                "Validation through /acg-check, not test hooks"
               ].map((item, i) => (
                 <li key={i} className="flex items-center space-x-3 text-gray-300">
                   <div className="h-2 w-2 rounded-full bg-success shadow-[0_0_8px_rgba(16,185,129,0.5)]" />
@@ -78,20 +78,14 @@ export const OutputPreview: React.FC = () => {
                             <Folder size={16} className="text-secondary" />
                             <span>skills/</span>
                         </div>
-                        <div className="pl-6 text-gray-500">
-                             <div>└── review/SKILL.md</div>
-                        </div>
-                        <div className="flex items-center space-x-2 text-gray-300 pt-1">
-                            <Folder size={16} className="text-primary" />
-                            <span>commands/</span>
-                        </div>
                         <div className="pl-6 text-gray-500 space-y-1">
-                            <div>├── spec.md</div>
-                            <div>├── research.md</div>
-                            <div>├── plan.md</div>
-                            <div>├── build.md</div>
-                            <div>├── check.md <span className="text-primary/60">tests</span></div>
-                            <div>└── ship.md</div>
+                            <div>├── review/SKILL.md</div>
+                            <div>├── acg-spec/SKILL.md</div>
+                            <div>├── acg-research/SKILL.md</div>
+                            <div>├── acg-plan/SKILL.md</div>
+                            <div>├── acg-build/SKILL.md</div>
+                            <div>├── acg-check/SKILL.md <span className="text-primary/60">tests</span></div>
+                            <div>└── acg-ship/SKILL.md</div>
                         </div>
                     </div>
                 </div>
